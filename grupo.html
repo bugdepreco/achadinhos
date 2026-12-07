@@ -1,31 +1,54 @@
 <!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Grupo de ofertas do WhatsApp | Bug de Preço</title>
-<meta name="description" content="Grupo grátis de ofertas no WhatsApp. Preço conferido todo dia: só chamamos de BUG o que é o menor preço de verdade.">
+<title>Promoção de verdade ou falsa? | Bug de Preço</title>
+<meta name="description" content="Grupo grátis de ofertas no WhatsApp. A gente confere o preço na página da loja e compara com o histórico antes de mandar.">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="Preço conferido. Bug de verdade. | Bug de Preço"><meta property="og:image" content="https://bugdepreco.github.io/achadinhos/logo-512.png">
+<meta property="og:title" content="Promoção de Natal ou promoção falsa? | Bug de Preço"><meta property="og:image" content="https://bugdepreco.github.io/achadinhos/lp-atriz-1.jpg">
 <link rel="icon" href="logo.png">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;background:#f6f4f1;color:#1d232a;line-height:1.45}
-.w{max-width:560px;margin:0 auto;padding:12px 16px 24px}
-.mk{display:flex;gap:10px;align-items:center;color:inherit;text-decoration:none}.mk img{width:40px;height:40px;border-radius:10px}
-.hero{background:linear-gradient(135deg,#f26b0f,#c2410c);color:#fff;border-radius:18px;padding:20px 16px;margin:10px 0;text-align:center}
-.hero h1{margin:0 0 6px;font-size:1.75rem;line-height:1.1}.hero h1 span{color:#ffd400}.hero p{margin:0 0 4px;color:#fff3e8}
-.wa{display:block;text-align:center;background:#25D366;color:#fff;font-weight:900;padding:19px 12px;font-size:20px;border-radius:14px;text-decoration:none;margin:14px 0 6px;box-shadow:0 6px 18px rgba(0,0,0,.25);animation:pulsa 1.6s ease-in-out infinite}
-@keyframes pulsa{50%{transform:scale(1.03)}}@media(prefers-reduced-motion:reduce){.wa{animation:none}}
-.alt{font-size:.85rem;margin:6px 0 0;color:#fff3e8}.alt a{color:#fff;font-weight:800}.alt small{opacity:.85}
+:root{--brand:#ea580c;--brand2:#c2410c;--yel:#ffd400;--ink:#16191d;--mut:#5b6570;--bg:#faf7f2;--card:#fff;--soft:#fde7d6;--wa:#25D366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;padding-bottom:84px}
+img,video{max-width:100%;display:block}.w{max-width:620px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:10px;padding:12px 0}.top img{width:36px;height:36px;border-radius:9px}.top b{font-size:1rem}.top span{font-size:.78rem;color:var(--mut);display:block;line-height:1.1}
+.hero{position:relative;border-radius:22px;overflow:hidden;background:#000;color:#fff;margin-bottom:6px}
+.hero video,.hero .poster{width:100%;aspect-ratio:4/5;object-fit:cover;opacity:.92}
+.hero .ov{position:absolute;inset:auto 0 0 0;padding:90px 18px 18px;background:linear-gradient(transparent,rgba(0,0,0,.88) 45%)}
+.tag{display:inline-block;background:var(--yel);color:var(--ink);font-weight:900;font-size:1.45rem;line-height:1.15;padding:4px 10px;border-radius:8px}
+.tag2{display:inline-block;background:var(--brand);color:#fff;font-weight:900;font-size:1.45rem;line-height:1.15;padding:4px 10px;border-radius:8px;margin-top:6px}
+.hero p{margin:12px 0 0;font-size:1rem;color:#f1f1f1}.ia{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.72);color:#fff;font-weight:700;font-size:.72rem;z-index:2;padding:3px 8px;border-radius:6px}
+.wa{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff;font-weight:900;padding:18px 12px;font-size:1.15rem;border-radius:14px;text-decoration:none;margin:14px 0 6px;box-shadow:0 8px 22px rgba(37,211,102,.35);animation:pulsa 1.8s ease-in-out infinite}
+@keyframes pulsa{50%{transform:scale(1.025)}}@media(prefers-reduced-motion:reduce){.wa{animation:none}}
+.mic{text-align:center;font-size:.85rem;color:var(--mut);margin:0}.alt{font-size:.82rem;text-align:center;color:var(--mut);margin:8px 0 0}.alt a{color:var(--brand2);font-weight:800}
 .ios{display:none}.ehios .ios{display:inline}.ehios .and{display:none}
-.cf{background:#fff;border-radius:14px;padding:12px 14px;margin:12px 0}.cf p{margin:6px 0}
-h2{font-size:1.15rem;margin:20px 0 4px}.sub{color:#5b6570;font-size:.9rem;margin:0 0 10px}
-.prova{width:100%;border-radius:14px;display:block}
+.sec{margin:34px 0}.kick{text-transform:uppercase;letter-spacing:.06em;font-size:.75rem;font-weight:800;color:var(--brand2);margin:0 0 4px}
+h2{font-size:1.45rem;line-height:1.2;margin:0 0 8px}.sub{color:var(--mut);margin:0 0 14px}
+.cap{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;background:var(--card);border-radius:16px;padding:12px;margin:10px 0;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.cap img{width:96px;height:120px;object-fit:cover;border-radius:12px}.cap p{margin:0;font-size:1rem}.cap q{font-style:italic}
+.enc{font-size:.78rem;color:var(--mut);background:#f1ece4;border-radius:10px;padding:8px 10px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}.nums div{background:var(--card);border-radius:14px;padding:12px 8px;text-align:center}
+.nums b{display:block;font-size:1.5rem;color:var(--brand2)}.nums span{font-size:.75rem;color:var(--mut);line-height:1.2;display:block}
+.ph{background:#0b141a;border-radius:28px;padding:10px;border:6px solid #1f2328;max-width:360px;margin:0 auto}
+.phh{display:flex;align-items:center;gap:8px;color:#e9edef;padding:4px 6px 10px}.phh img{width:34px;height:34px;border-radius:50%}.phh small{display:block;color:#8696a0;font-size:.72rem}
+.bb{background:#005c4b;color:#e9edef;border-radius:12px;padding:6px;margin:8px 0 8px 22px;position:relative;font-size:.8rem}
+.bb img{border-radius:8px;width:100%;aspect-ratio:2/1;object-fit:contain;background:#fff}.bb p{margin:6px 4px 14px}.lk{color:#53bdeb;text-decoration:underline}.hr{position:absolute;right:8px;bottom:4px;font-size:.65rem;color:#a6c3bd}
+.steps{counter-reset:s;display:grid;gap:10px}.st{background:var(--card);border-radius:16px;padding:14px 14px 14px 58px;position:relative}
+.st:before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;font-weight:900;display:grid;place-items:center}
+.st b{display:block}.st span{color:var(--mut);font-size:.92rem}
+.gfx{background:var(--card);border-radius:16px;padding:12px}.gfx svg{width:100%;height:auto}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:.82rem;color:var(--mut);margin-top:6px}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+.prova{width:100%;border-radius:16px}
 .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.of{background:#fff;border-radius:14px;padding:10px;display:flex;flex-direction:column;color:inherit;text-decoration:none;min-width:0;position:relative}
-.of img{width:100%;aspect-ratio:1;object-fit:contain}.of h3{font-size:.88rem;margin:6px 0 2px;overflow-wrap:anywhere}
-.sb{position:absolute;top:8px;left:8px;background:#1d232a;color:#fff;font-size:11px;font-weight:800;padding:3px 7px;border-radius:6px}.sb.bug{background:#d62828}
-.pz b{font-size:1.1rem}.pz s{color:#5b6570;margin-left:4px;font-size:.8rem}.off{background:#d62828;color:#fff;font-weight:800;border-radius:6px;padding:1px 6px;margin-left:4px;font-size:.75rem}
-.vis{font-size:.75rem;color:#5b6570}
-.fim{background:#1d232a;color:#fff;border-radius:18px;padding:16px;margin:20px 0 0;text-align:center}
-.av{font-size:.75rem;color:#5b6570;margin-top:16px;text-align:center}
+.of{background:var(--card);border-radius:14px;padding:10px;display:flex;flex-direction:column;color:inherit;text-decoration:none;min-width:0;position:relative}
+.of img{width:100%;aspect-ratio:1;object-fit:contain}.of h3{font-size:.86rem;margin:6px 0 2px;overflow-wrap:anywhere}
+.sb{position:absolute;top:8px;left:8px;background:var(--ink);color:#fff;font-size:11px;font-weight:800;padding:3px 7px;border-radius:6px}.sb.bug{background:#d62828}
+.pz b{font-size:1.05rem}.pz s{color:var(--mut);margin-left:4px;font-size:.78rem}.off{background:#d62828;color:#fff;font-weight:800;border-radius:6px;padding:1px 6px;margin-left:4px;font-size:.72rem}
+.vis{font-size:.72rem;color:var(--mut)}
+details{background:var(--card);border-radius:14px;padding:12px 14px;margin:8px 0}summary{font-weight:800;cursor:pointer}details p{margin:8px 0 0;color:var(--mut)}
+.fim{background:var(--ink);color:#fff;border-radius:22px;padding:18px;text-align:center;display:grid;grid-template-columns:90px 1fr;gap:14px;align-items:center;text-align:left}
+.fim img{width:90px;height:112px;object-fit:cover;border-radius:14px}.fim h2{color:#fff;font-size:1.2rem}.fim .wa{grid-column:1/-1}
+.av{font-size:.74rem;color:var(--mut);margin:20px 0;text-align:center}
+.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:1px solid #eee;padding:10px 16px calc(10px + env(safe-area-inset-bottom));transform:translateY(110%);transition:transform .25s}
+.bar.on{transform:none}.bar .wa{margin:0 auto;max-width:588px;padding:14px;animation:none}
 </style><script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
@@ -34,17 +57,56 @@ fbq('init','288623416626444');fbq('track','PageView');
 var _lead=0;document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.wa,a.and,a.ios');
 if(!a||_lead)return;_lead=1;fbq('track','Lead');ev.preventDefault();var h=a.href;setTimeout(function(){location.href=h},350);},true);
 </script><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=288623416626444&ev=PageView&noscript=1"/></noscript></head><body><div class="w">
-<a class="mk" href="index.html"><img src="logo.png" alt=""><div><b>Bug de Preço</b><br><span style="font-size:.82rem;color:#5b6570">caçadores de bug de preço</span></div></a>
-<section class="hero"><h1>Preço conferido.<br><span>Bug de verdade.</span></h1>
-<p>Grupo grátis no WhatsApp. A gente confere o preço todo dia e só chama de BUG o que é o menor preço de verdade.</p>
+<header class="top"><img src="logo.png" alt=""><div><b>Bug de Preço</b><span>preço conferido · bug de verdade</span></div></header>
+
+<section class="hero" id="topo"><span class="ia">Personagem gerada com IA</span>
+<video src="lp-atriz.mp4?v=120620" poster="lp-atriz-1.jpg" autoplay muted loop playsinline preload="metadata"></video>
+<div class="ov"><span class="tag">PROMOÇÃO DE NATAL</span><br><span class="tag2">OU PROMOÇÃO FALSA?</span>
+<p>A gente confere o preço na página da loja e compara com o histórico <b>antes</b> de mandar no grupo.</p></div></section>
 <a class="wa" href="https://chat.whatsapp.com/FwVLr9OX9CNKrpkwN37nwq" data-goatcounter-click="grupo-entrar-topo" data-goatcounter-title="Entrar no grupo">💬 Entrar no grupo grátis</a>
-<p class="alt">Não abriu? <a href="intent://chat/?code=FwVLr9OX9CNKrpkwN37nwq#Intent;scheme=whatsapp;package=com.whatsapp;end" class="and" data-goatcounter-click="grupo-app">Abrir direto no app do WhatsApp</a><a href="whatsapp://chat?code=FwVLr9OX9CNKrpkwN37nwq" class="ios" data-goatcounter-click="grupo-app">Abrir direto no app do WhatsApp</a><br><small>No Instagram/Facebook: toque em ⋯ no canto e em "Abrir no navegador".</small></p></section>
-<div class="cf"><p>🐞 <b>BUG REAL</b>: o menor preço que já vimos naquele produto, com gráfico de prova.</p>
-<p>🔎 <b>Oferta conferida</b>: desconto que a loja mostra, com o preço conferido no dia.</p>
-<p>✅ Grátis, só ofertas (sem conversa) e você sai quando quiser.</p></div>
-<h2>🐞 Exemplo de BUG REAL de hoje</h2><p class="sub">Relógio masculino de pulso com pulseira de couro: o menor preço que já vimos, 5% abaixo do normal. É assim que chega no grupo.</p><img class="prova" src="grupo-prova.jpg?v=120617" alt="Arte de bug real com gráfico de preços">
-<h2>Conferidos hoje</h2><p class="sub">Preço e estoque mudam rápido: quem está no grupo vê primeiro.</p>
-<div class="gr"><a class="of" href="https://meli.la/2oW7k9H" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="MLBU4357837971"><span class="sb bug">🐞 BUG REAL</span><img src="p-MLBU4357837971.jpg" alt="Relógio masculino de pulso com pulseira de couro" loading="lazy"><h3>Relógio masculino de pulso com pulseira de couro</h3><div class="pz"><b>R$ 29,90</b><s>R$ 66,50</s><span class="off">-55%</span></div><div class="vis">🕒 conferido hoje 17h00 · Mercado Livre</div></a><a class="of" href="https://s.shopee.com.br/7fbovIjzFE" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHP1W11zb0DYk"><span class="sb">🔎 conferida</span><img src="p-SHP1W11zb0DYk.jpg" alt="Kit 10 petisqueiras barquinha brancas para petiscos" loading="lazy"><h3>Kit 10 petisqueiras barquinha brancas para petiscos</h3><div class="pz"><b>R$ 19,78</b><s>R$ 119,90</s><span class="off">-84%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shopee</div></a><a class="of" href="https://onelink.shein.com/61/68zzmbhhede2?ismg_ol=IgPL6XUw1MO_01_KOC-C" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHN195410740"><span class="sb">🔎 conferida</span><img src="p-SHN195410740.jpg" alt="Kit 12 pares de meias soquete unissex" loading="lazy"><h3>Kit 12 pares de meias soquete unissex</h3><div class="pz"><b>R$ 8,68</b><s>R$ 50,00</s><span class="off">-83%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shein</div></a><a class="of" href="https://onelink.shein.com/63/6afxc5r1cb4l?ismg_ol=5m6eB6Dmgys_01_KOC-C" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHN42061986"><span class="sb">🔎 conferida</span><img src="p-SHN42061986.jpg" alt="Jogo 12 utensílios de silicone com copo suporte" loading="lazy"><h3>Jogo 12 utensílios de silicone com copo suporte</h3><div class="pz"><b>R$ 29,99</b><s>R$ 169,99</s><span class="off">-82%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shein</div></a><a class="of" href="https://s.shopee.com.br/40iSzRN9NH" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHPLozw6IGza"><span class="sb">🔎 conferida</span><img src="p-SHPLozw6IGza.jpg" alt="Macaquinho fitness costas abertas" loading="lazy"><h3>Macaquinho fitness costas abertas</h3><div class="pz"><b>R$ 44,99</b><s>R$ 229,99</s><span class="off">-80%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shopee</div></a><a class="of" href="https://s.shopee.com.br/50b0cTBNNi" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHP4LL8hUfu1v"><span class="sb">🔎 conferida</span><img src="p-SHP4LL8hUfu1v.jpg" alt="Fone de ouvido sem fio com cancelamento de ruído" loading="lazy"><h3>Fone de ouvido sem fio com cancelamento de ruído</h3><div class="pz"><b>R$ 42,89</b><s>R$ 199,00</s><span class="off">-78%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shopee</div></a></div>
-<div class="fim"><b>Quer receber isso no celular?</b><a class="wa" href="https://chat.whatsapp.com/FwVLr9OX9CNKrpkwN37nwq" data-goatcounter-click="grupo-entrar-fim" data-goatcounter-title="Entrar no grupo">💬 Quero entrar no grupo</a></div>
-<p class="av">#publi: links de afiliado. Preços vistos no horário indicado; confira sempre na loja antes de comprar.</p>
-</div><script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.body.classList.add("ehios")</script></body></html>
+<p class="mic">✅ Grátis · só ofertas, sem conversa · sai quando quiser</p>
+<p class="alt">Não abriu? <a href="intent://chat/?code=FwVLr9OX9CNKrpkwN37nwq#Intent;scheme=whatsapp;package=com.whatsapp;end" class="and" data-goatcounter-click="grupo-app">Abrir direto no app do WhatsApp</a><a href="whatsapp://chat?code=FwVLr9OX9CNKrpkwN37nwq" class="ios" data-goatcounter-click="grupo-app">Abrir direto no app do WhatsApp</a><br><small>No Instagram/Facebook: toque em ⋯ e em "Abrir no navegador".</small></p>
+<div class="nums"><div><b>97</b><span>ofertas conferidas hoje</span></div><div><b>4</b><span>lojas: Shopee, Shein, Amazon e ML</span></div><div><b>R$ 0</b><span>pra entrar</span></div></div>
+
+<section class="sec"><p class="kick">A história da Carla</p><h2>"Eu caí no de/por inventado"</h2>
+<div class="cap"><img src="lp-atriz-1.jpg" alt="Carla desconfiada" loading="lazy"><p><q>Comprei uma air fryer "de R$ 899 por R$ 449" na Black Friday. Duas semanas depois ela estava R$ 399… sem promoção nenhuma.</q></p></div>
+<div class="cap"><img src="lp-atriz-2.jpg" alt="Carla olhando o celular" loading="lazy"><p><q>Passei a desconfiar de todo desconto. Só que eu não tenho tempo de ficar conferindo preço todo dia.</q></p></div>
+<div class="cap"><img src="lp-atriz-3.jpg" alt="Carla sorrindo" loading="lazy"><p><q>Agora eu sigo um grupo que faz isso por mim: confere na loja, mostra o horário e só chama de <b>BUG</b> quando é o menor preço que eles já viram.</q></p></div>
+<p class="enc">Encenação: a Carla é uma personagem criada com IA e a história ilustra uma situação comum. As ofertas, os preços e o histórico desta página são reais.</p></section>
+
+<section class="sec"><p class="kick">Por dentro do grupo</p><h2>É assim que chega no seu WhatsApp</h2>
+<p class="sub">Ofertas que saíram hoje, do jeito que aparecem lá: umas 61 por dia, dá pra silenciar e olhar quando quiser.</p>
+<div class="ph"><div class="phh"><img src="logo.png" alt=""><div>Bug de Preço 🐞 Ofertas<small>grupo · só ofertas</small></div></div><div class="bb"><img src="p-MLBU4357837971.jpg" alt="" loading="lazy"><p><b>🐞 BUG REAL</b>: Relógio masculino de pulso com pulseira de couro<br>De R$ 66,50 por <b>R$ 29,90</b> (-55%) na Mercado Livre<br><span class="lk">Link do produto</span><br>Conferido hoje 17h00 #publi</p><span class="hr">17:00</span></div><div class="bb"><img src="p-SHP1W11zb0DYk.jpg" alt="" loading="lazy"><p><b>🔎 Oferta conferida</b>: Kit 10 petisqueiras barquinha brancas para petiscos<br>De R$ 119,90 por <b>R$ 19,78</b> (-84%) na Shopee<br><span class="lk">Link do produto</span><br>Conferido hoje 17h00 #publi</p><span class="hr">17:00</span></div></div></section>
+
+<section class="sec"><p class="kick">Como funciona</p><h2>3 conferências antes de cada oferta</h2>
+<div class="steps"><div class="st"><b>Abrimos a página da loja</b><span>O preço da mensagem é o que a loja mostra, com o horário da conferência.</span></div>
+<div class="st"><b>Comparamos com o histórico</b><span>Registramos o preço várias vezes por dia. "De" inflado não passa batido.</span></div>
+<div class="st"><b>Separamos bug de oferta</b><span>🐞 BUG REAL só quando é o menor preço que já vimos. O resto vai como 🔎 oferta conferida.</span></div></div></section>
+
+<section class="sec"><p class="kick">Prova real, não encenação</p>
+<h2>O que a gente olha antes de mandar</h2>
+<p class="sub">Histórico que registramos de <b>Relógio masculino de pulso com pulseira de couro</b> (Mercado Livre), desde 29/11. Um "de/por" bonito não basta: comparamos com o que o preço já foi.</p>
+<div class="gfx"><svg viewBox="0 0 320 140" role="img" aria-label="Gráfico do menor preço por dia">
+<polygon points="14,126 14.0,14.0 55.7,69.5 97.4,14.0 139.1,14.0 180.9,126.0 222.6,126.0 264.3,126.0 306.0,126.0 306,126" fill="var(--soft)"/><polyline points="14.0,14.0 55.7,69.5 97.4,14.0 139.1,14.0 180.9,126.0 222.6,126.0 264.3,126.0 306.0,126.0" fill="none" stroke="var(--brand)" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="180.9" cy="126.0" r="5" fill="#16a34a"/><circle cx="306.0" cy="126.0" r="5" fill="var(--ink)"/></svg>
+<div class="leg"><span><i style="background:#16a34a"></i>menor: R$ 29,90</span><span><i style="background:var(--ink)"></i>hoje: R$ 29,90</span><span>maior: R$ 33,25</span></div></div></section>
+<section class="sec"><p class="kick">🐞 Bug real de hoje</p><h2>Relógio masculino de pulso com pulseira de couro</h2><p class="sub">O menor preço que já vimos, 5% abaixo do normal. É assim que chega no grupo.</p><img class="prova" src="grupo-prova.jpg?v=120620" alt="Arte de bug real com gráfico de preços" loading="lazy"></section>
+
+<section class="sec"><p class="kick">Conferidos hoje</p><h2>Ofertas do dia</h2><p class="sub">Preço e estoque mudam rápido: quem está no grupo vê primeiro.</p>
+<div class="gr"><a class="of" href="https://meli.la/2oW7k9H" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="MLBU4357837971"><span class="sb bug">🐞 BUG REAL</span><img src="p-MLBU4357837971.jpg" alt="Relógio masculino de pulso com pulseira de couro" loading="lazy"><h3>Relógio masculino de pulso com pulseira de couro</h3><div class="pz"><b>R$ 29,90</b><s>R$ 66,50</s><span class="off">-55%</span></div><div class="vis">🕒 conferido hoje 17h00 · Mercado Livre</div></a><a class="of" href="https://s.shopee.com.br/7fbovIjzFE" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHP1W11zb0DYk"><span class="sb">🔎 conferida</span><img src="p-SHP1W11zb0DYk.jpg" alt="Kit 10 petisqueiras barquinha brancas para petiscos" loading="lazy"><h3>Kit 10 petisqueiras barquinha brancas para petiscos</h3><div class="pz"><b>R$ 19,78</b><s>R$ 119,90</s><span class="off">-84%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shopee</div></a><a class="of" href="https://onelink.shein.com/61/68zzmbhhede2?ismg_ol=IgPL6XUw1MO_01_KOC-C" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHN195410740"><span class="sb">🔎 conferida</span><img src="p-SHN195410740.jpg" alt="Kit 12 pares de meias soquete unissex" loading="lazy"><h3>Kit 12 pares de meias soquete unissex</h3><div class="pz"><b>R$ 8,68</b><s>R$ 50,00</s><span class="off">-83%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shein</div></a><a class="of" href="https://onelink.shein.com/63/6afxc5r1cb4l?ismg_ol=5m6eB6Dmgys_01_KOC-C" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHN42061986"><span class="sb">🔎 conferida</span><img src="p-SHN42061986.jpg" alt="Jogo 12 utensílios de silicone com copo suporte" loading="lazy"><h3>Jogo 12 utensílios de silicone com copo suporte</h3><div class="pz"><b>R$ 29,99</b><s>R$ 169,99</s><span class="off">-82%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shein</div></a><a class="of" href="https://s.shopee.com.br/40iSzRN9NH" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHPLozw6IGza"><span class="sb">🔎 conferida</span><img src="p-SHPLozw6IGza.jpg" alt="Macaquinho fitness costas abertas" loading="lazy"><h3>Macaquinho fitness costas abertas</h3><div class="pz"><b>R$ 44,99</b><s>R$ 229,99</s><span class="off">-80%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shopee</div></a><a class="of" href="https://s.shopee.com.br/50b0cTBNNi" rel="sponsored nofollow" target="_blank" data-goatcounter-click="grupo-produto" data-goatcounter-title="SHP4LL8hUfu1v"><span class="sb">🔎 conferida</span><img src="p-SHP4LL8hUfu1v.jpg" alt="Fone de ouvido sem fio com cancelamento de ruído" loading="lazy"><h3>Fone de ouvido sem fio com cancelamento de ruído</h3><div class="pz"><b>R$ 42,89</b><s>R$ 199,00</s><span class="off">-78%</span></div><div class="vis">🕒 conferido hoje 17h00 · Shopee</div></a></div></section>
+
+<section class="sec"><h2>Perguntas rápidas</h2>
+<details><summary>É grátis mesmo?</summary><p>Sim. Você não paga nada para entrar nem para ficar.</p></details>
+<details><summary>Vai encher meu WhatsApp?</summary><p>No grupo só a gente posta ofertas, sem conversa nem corrente. Você pode silenciar e abrir quando quiser.</p></details>
+<details><summary>Como vocês ganham dinheiro?</summary><p>Com links de afiliado (#publi): a loja paga uma comissão quando alguém compra pelo link, e o preço para você é o mesmo.</p></details>
+<details><summary>E se eu não gostar?</summary><p>É só sair do grupo, a qualquer momento.</p></details></section>
+
+<section class="fim"><img src="lp-atriz-3.jpg" alt="" loading="lazy"><div><h2>Bora parar de cair em promoção falsa?</h2><span style="color:#cfd3d8;font-size:.9rem">Entra no grupo e recebe as ofertas conferidas.</span></div>
+<a class="wa" href="https://chat.whatsapp.com/FwVLr9OX9CNKrpkwN37nwq" data-goatcounter-click="grupo-entrar-fim" data-goatcounter-title="Entrar no grupo">💬 Quero entrar no grupo</a></section>
+<p class="av">#publi: links de afiliado. Preços vistos no horário indicado; confira sempre na loja antes de comprar. Personagem e história da Carla são encenação criada com IA.</p>
+</div>
+<div class="bar" id="bar"><a class="wa" href="https://chat.whatsapp.com/FwVLr9OX9CNKrpkwN37nwq" data-goatcounter-click="grupo-entrar-barra" data-goatcounter-title="Entrar no grupo">💬 Entrar no grupo grátis</a></div>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.body.classList.add("ehios");
+var t=document.getElementById("topo"),b=document.getElementById("bar");
+if("IntersectionObserver"in window)new IntersectionObserver(function(e){b.classList.toggle("on",!e[0].isIntersecting)}).observe(t);else b.classList.add("on");</script>
+</body></html>
